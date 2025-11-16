@@ -1,0 +1,119 @@
+
+@Target_HostAddress = http://localhost:5003
+
+### SISTEMA A - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-a/clientes
+
+### SISTEMA A - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-a/data-ultima-atualizacao
+
+### SISTEMA A - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-a/validar-integracao
+
+### SISTEMA B - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-b/clientes
+
+### SISTEMA B - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-b/data-ultima-atualizacao
+
+### SISTEMA B - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-b/validar-integracao
+
+### SISTEMA C - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-c/clientes
+
+### SISTEMA C - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-c/data-ultima-atualizacao
+
+### SISTEMA C - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-c/validar-integracao
+
+### SISTEMA D - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-d/clientes
+
+### SISTEMA D - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-d/data-ultima-atualizacao
+
+### SISTEMA D - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-d/validar-integracao
+
+### SISTEMA E - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-e/clientes
+
+### SISTEMA E - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-e/data-ultima-atualizacao
+
+### SISTEMA E - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-e/validar-integracao
+
+### SISTEMA F - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-f/clientes
+
+### SISTEMA F - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-f/data-ultima-atualizacao
+
+### SISTEMA F - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-f/validar-integracao
+
+### SISTEMA G - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-g/clientes
+
+### SISTEMA G - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-g/data-ultima-atualizacao
+
+### SISTEMA G - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-g/validar-integracao
+
+### SISTEMA H - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-h/clientes
+
+### SISTEMA H - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-h/data-ultima-atualizacao
+
+### SISTEMA H - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-h/validar-integracao
+
+### SISTEMA I - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-i/clientes
+
+### SISTEMA I - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-i/data-ultima-atualizacao
+
+### SISTEMA I - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-i/validar-integracao
+
+### SISTEMA J - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-j/clientes
+
+### SISTEMA J - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-j/data-ultima-atualizacao
+
+### SISTEMA J - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-j/validar-integracao
+
+### SISTEMA K - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-h/clientes
+
+### SISTEMA K - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-h/data-ultima-atualizacao
+
+### SISTEMA K - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-h/validar-integracao
+
+### SISTEMA L - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-l/clientes
+
+### SISTEMA L - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-l/data-ultima-atualizacao
+
+### SISTEMA L - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-l/validar-integracao
+
+### SISTEMA M - CLIENTES
+GET {{Target_HostAddress}}/api/client/sistema-m/clientes
+
+### SISTEMA M - DATA ÚLTIMA ATUALIZAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-m/data-ultima-atualizacao
+
+### SISTEMA M - VALIDAR INTEGRAÇÃO
+GET {{Target_HostAddress}}/api/client/sistema-m/validar-integracao

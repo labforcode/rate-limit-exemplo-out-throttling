@@ -1,0 +1,17 @@
+
+@Target_HostAddress = http://localhost:5191
+
+###
+GET {{Target_HostAddress}}/api/token/teste/
+
+###
+GET {{Target_HostAddress}}/api/clientes/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0ZSIsImp0aSI6ImFhOTk0ZGU4LTM2NTQtNGZmZC05YzFmLTYwMTVkOTc0YTYxYSIsImV4cCI6MTc2MzMwNTAzNCwiaXNzIjoiVGFyZ2V0IiwiYXVkIjoiQ2xpZW50In0.0tzLapbIsnVY0Knx5LiTOr-HFYBUTWca7-bI1iuFa8c
+
+###
+GET{{Target_HostAddress}}/api/data-ultima-atualizacao/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0ZSIsImp0aSI6ImFhOTk0ZGU4LTM2NTQtNGZmZC05YzFmLTYwMTVkOTc0YTYxYSIsImV4cCI6MTc2MzMwNTAzNCwiaXNzIjoiVGFyZ2V0IiwiYXVkIjoiQ2xpZW50In0.0tzLapbIsnVY0Knx5LiTOr-HFYBUTWca7-bI1iuFa8c
+
+###
+GET{{Target_HostAddress}}/api/validar-integracao/teste/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0ZSIsImp0aSI6ImFhOTk0ZGU4LTM2NTQtNGZmZC05YzFmLTYwMTVkOTc0YTYxYSIsImV4cCI6MTc2MzMwNTAzNCwiaXNzIjoiVGFyZ2V0IiwiYXVkIjoiQ2xpZW50In0.0tzLapbIsnVY0Knx5LiTOr-HFYBUTWca7-bI1iuFa8c
